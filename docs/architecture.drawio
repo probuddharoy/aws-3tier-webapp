@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="VJxqE2NyQNIGr30ebrP1">
-    <mxGraphModel dx="2281" dy="781" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="4069" dy="1756" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -95,7 +95,7 @@
             <mxPoint x="174.02000000000012" y="335.904" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="J59Sm3JuYcH3gOYifw-I-42" parent="J59Sm3JuYcH3gOYifw-I-21" style="rounded=0;whiteSpace=wrap;html=1;" value="EC2 Instance&amp;nbsp;&lt;br&gt;App-SG: inbound 80 from ALB-SG only" vertex="1">
+        <mxCell id="J59Sm3JuYcH3gOYifw-I-42" parent="J59Sm3JuYcH3gOYifw-I-21" style="rounded=0;whiteSpace=wrap;html=1;" value="EC2 Instance&lt;br&gt;App-SG: inbound 80 from&lt;br&gt;ALB-SG only" vertex="1">
           <mxGeometry height="68" width="170" x="390" y="334" as="geometry" />
         </mxCell>
         <mxCell id="J59Sm3JuYcH3gOYifw-I-93" edge="1" parent="J59Sm3JuYcH3gOYifw-I-21" source="J59Sm3JuYcH3gOYifw-I-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.552;exitY=1.007;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
@@ -111,19 +111,19 @@
           <mxGeometry height="181" width="214" x="-8" y="1135" as="geometry" />
         </mxCell>
         <mxCell id="J59Sm3JuYcH3gOYifw-I-85" parent="J59Sm3JuYcH3gOYifw-I-44" style="fillColor=none;strokeColor=#DD3522;verticalAlign=top;fontStyle=0;fontColor=#DD3522;whiteSpace=wrap;html=1;" value="&#xa;DB-SG: inbound DB port from App-SG only&#xa;&#xa;" vertex="1">
-          <mxGeometry height="60" width="130" x="27" y="111" as="geometry" />
+          <mxGeometry height="60" width="130" x="39" y="111" as="geometry" />
+        </mxCell>
+        <mxCell id="D71gpkz7RVhSD7zJpXTS-2" parent="J59Sm3JuYcH3gOYifw-I-44" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.storage.relational_database;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="53" width="66" x="68" y="45" as="geometry" />
         </mxCell>
         <mxCell id="J59Sm3JuYcH3gOYifw-I-50" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#00A4A6;fillColor=#E6F6F7;verticalAlign=top;align=left;spacingLeft=30;fontColor=#147EBA;dashed=0;" value="Standby Database 10.0.22.0/24(Optional)" vertex="1">
           <mxGeometry height="181" width="214" x="306" y="1135" as="geometry" />
         </mxCell>
         <mxCell id="J59Sm3JuYcH3gOYifw-I-52" parent="J59Sm3JuYcH3gOYifw-I-50" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.storage.relational_database;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="53" width="66" x="112" y="46" as="geometry" />
+          <mxGeometry height="53" width="66" x="65" y="46" as="geometry" />
         </mxCell>
         <mxCell id="J59Sm3JuYcH3gOYifw-I-88" parent="J59Sm3JuYcH3gOYifw-I-50" style="fillColor=none;strokeColor=#DD3522;verticalAlign=top;fontStyle=0;fontColor=#DD3522;whiteSpace=wrap;html=1;" value="&#xa;DB-SG: inbound DB port from App-SG only&#xa;&#xa;" vertex="1">
-          <mxGeometry height="60" width="130" x="14" y="111" as="geometry" />
-        </mxCell>
-        <mxCell id="J59Sm3JuYcH3gOYifw-I-51" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.storage.relational_database;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="53" width="66" x="19" y="1191" as="geometry" />
+          <mxGeometry height="60" width="130" x="42" y="111" as="geometry" />
         </mxCell>
         <mxCell id="J59Sm3JuYcH3gOYifw-I-80" edge="1" parent="1" source="J59Sm3JuYcH3gOYifw-I-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#1ba1e2;strokeColor=#006EAF;exitX=0.145;exitY=1.01;exitDx=0;exitDy=0;exitPerimeter=0;" target="J59Sm3JuYcH3gOYifw-I-44">
           <mxGeometry relative="1" x="0.8097" as="geometry">
@@ -132,9 +132,6 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="J59Sm3JuYcH3gOYifw-I-83" edge="1" parent="1" source="J59Sm3JuYcH3gOYifw-I-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;" target="J59Sm3JuYcH3gOYifw-I-55">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="J59Sm3JuYcH3gOYifw-I-96" edge="1" parent="1" source="J59Sm3JuYcH3gOYifw-I-94" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.976;exitY=0.357;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitPerimeter=0;" target="J59Sm3JuYcH3gOYifw-I-42">
           <mxGeometry relative="1" x="0.0545" as="geometry" />
         </mxCell>
@@ -142,16 +139,23 @@
           <mxGeometry relative="1" x="0.0424" as="geometry" />
         </mxCell>
         <mxCell id="ZkfmWPCO8WG2PN7fpIrH-9" edge="1" parent="1" source="J59Sm3JuYcH3gOYifw-I-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#1ba1e2;strokeColor=#006EAF;" target="J59Sm3JuYcH3gOYifw-I-44">
-          <mxGeometry relative="1" x="0.181" as="geometry">
+          <mxGeometry relative="1" x="0.7726" as="geometry">
             <Array as="points">
               <mxPoint x="411" y="1120" />
-              <mxPoint x="260" y="1120" />
-              <mxPoint x="260" y="1209.7" />
+              <mxPoint x="170" y="1120" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="ZkfmWPCO8WG2PN7fpIrH-11" edge="1" parent="1" source="J59Sm3JuYcH3gOYifw-I-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.109;entryY=0.83;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#1ba1e2;strokeColor=#006EAF;" target="J59Sm3JuYcH3gOYifw-I-23" value="Replication">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D71gpkz7RVhSD7zJpXTS-3" edge="1" parent="1" source="J59Sm3JuYcH3gOYifw-I-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.224;exitY=0.18;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#60a917;strokeColor=#2D7600;" target="J59Sm3JuYcH3gOYifw-I-55">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-90" y="851" />
+              <mxPoint x="-90" y="640" />
+            </Array>
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
