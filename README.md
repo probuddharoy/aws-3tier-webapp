@@ -10,7 +10,7 @@ web tier in private subnets, and a private RDS database.
 ## Architecture
 ![Architecture](docs/architecture.png)
 
-## What's in it
+## Services used
 - Custom VPC, 2 Availability Zones, public / private app / private DB subnets
 - ALB in public subnets, EC2 in an Auto Scaling group in private subnets
 - RDS MySQL in private DB subnets (no public access)
