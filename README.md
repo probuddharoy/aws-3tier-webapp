@@ -4,7 +4,7 @@ This is a repository that shows how to deploy a webapp using AWS
 
 # AWS 3-Tier Web App
 
-Short description: a notes app on AWS with a load balancer, auto scaling
+A notes app on AWS with a load balancer, auto scaling
 web tier in private subnets, and a private RDS database.
 
 ## Architecture
